@@ -49,11 +49,11 @@
 
 ## CP5 — Partition Pruning (10 phút)
 
-- **Mục tiêu:** Partition summary giúp bỏ qua file chắc chắn không phù hợp trước khi đọc dữ liệu. Trong lab, bucket dùng hash ổn định MD5 và truncate lấy tiền tố để quan sát cơ chế pruning. Đây không phải implementation bucket tương thích Iceberg production.
+- **Mục tiêu:** Partition summary giúp bỏ qua file chắc chắn không phù hợp trước khi đọc dữ liệu. Trong lab, bucket dùng hash ổn định MD5 và truncate lấy tiền tố để quan sát cơ chế pruning. Đây không phải implementation bucket tương thích I~ceberg production.
 - **Cần làm:** sửa `run_partition_pruning_drill` trong `lab/src/template.py`. Tạo bốn file theo bưu cục; giải thích plan khi lọc HN-CG và vùng HN.
 - **Sản phẩm:** code và log kiểm tra M5; giải thích và đường dẫn bằng chứng trong báo cáo.
 - **Cần hiểu:** Partition summary giúp bỏ qua file chắc chắn không phù hợp trước khi đọc dữ liệu. Trong lab, bucket dùng hash ổn định MD5 và truncate lấy tiền tố để quan sát cơ chế pruning. Đây không phải implementation bucket tương thích Iceberg production.
-- **Tự kiểm tra:** `python lab/tools/test_lab.py lab/tests/autograder -k m5 -q`. Plan có 4 file, bỏ qua ít nhất 2 file và trả đúng CHUNK-COD-01A, CHUNK-COD-01B.
+- **Tự kiểm tra:** `python lab/tools/test_lab.py lab/tests/autograder -k m5 -q`. Plan có 4 file, bỏ qua ít nhất 2 file và trả đúng CHUNK-COD-01A, CHUNK-COD-01~B.
 
 
 ## Tự kiểm và nộp (13 phút)
