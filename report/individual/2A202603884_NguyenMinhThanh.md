@@ -6,7 +6,8 @@
 - MSSV: 2A202603884
 - Lớp: K5 - L3/L4 - Track2
 - Repo bài nộp: https://github.com/thanhhy98/K5-L3L4-Track2-DAY19-NguyenMinhThanh-2A202603884-Lakehouse-AI-Data
-- Commit được nộp: cập nhật sau commit
+- Commit được nộp: 6496fb2
+ 
 - Python / hệ điều hành: Python 3.14.4; Linux
 - Dependency: pytest 8.4.2, NumPy 2.5.4
 
